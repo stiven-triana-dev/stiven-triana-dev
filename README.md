@@ -1,6 +1,6 @@
 # ¡Hola! Soy Stiven 👋
 
-**Estudiante de Ingeniería de Sistemas** (6.º semestre, UNISANGIL) · San Gil, Colombia
+**Estudiante de Ingeniería de Sistemas** (7.º semestre, UNISANGIL) · San Gil, Colombia
 
 Busco mi primera oportunidad como desarrollador junior, de backend, full stack o QA. Me gusta construir aplicaciones completas y publicarlas en línea, entender cómo se conectan el frontend, el backend y la base de datos, y escribir código con pruebas que otra persona pueda mantener. En los README de cada proyecto cuento lo que aprendí, lo que falló y cómo lo resolví.
 
