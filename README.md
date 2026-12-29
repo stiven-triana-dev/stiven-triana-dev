@@ -79,7 +79,7 @@ API en C# con ASP.NET Core (.NET 10) para registrar a quién le compra mercancí
 **Calidad:** Playwright · Postman · JUnit · Mockito · xUnit · pytest · Vitest · node:test · ESLint · ruff · mypy · GitHub Actions  
 **Herramientas:** Git · Docker · Linux (WSL) · Render · Neon
 
-**Idiomas:** español nativo · inglés B1 (en formación)
+**Idiomas:** español nativo · inglés B1
 
 ---
 
